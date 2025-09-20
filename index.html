@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedSandbox™ - AI-Powered Compliance Sandbox for Healthcare</title>
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧬</text></svg>">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+    <style>
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .float-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .glass-effect {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 overflow-x-hidden">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-effect">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-3">
+                    <span class="text-3xl">🧬</span>
+                    <span class="text-2xl font-bold gradient-text">MedSandbox™</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#features" class="text-gray-700 hover:text-purple-600 transition-colors">Features</a>
+                    <a href="#pricing" class="text-gray-700 hover:text-purple-600 transition-colors">Pricing</a>
+                    <a href="#contact" class="text-gray-700 hover:text-purple-600 transition-colors">Contact</a>
+                </div>
+                <button class="md:hidden" id="menu-toggle">
+                    <i data-feather="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <div id="vanta-bg" class="absolute inset-0 z-0"></div>
+        <div class="relative z-10 text-center px-4 max-w-6xl mx-auto">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6" data-aos="fade-up">
+                <span class="gradient-text">MedSandbox™</span>
+            </h1>
+            <p class="text-2xl md:text-3xl text-gray-700 mb-8 font-light" data-aos="fade-up" data-aos-delay="200">
+                Where Medical AI Breakthroughs Begin Their Journey™
+            </p>
+            <p class="text-lg md:text-xl text-gray-600 mb-12 max-w-3xl mx-auto leading-relaxed" data-aos="fade-up" data-aos-delay="400">
+                Launch, test, and validate AI models in a compliance-native sandbox designed for healthcare innovators, medtech startups, hospitals, and research institutes. Transform your medical AI vision into reality while maintaining full regulatory compliance.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center" data-aos="fade-up" data-aos-delay="600">
+                <button class="px-8 py-4 bg-gradient-to-r from-purple-600 to-blue-600 text-white rounded-full font-semibold hover:from-purple-700 hover:to-blue-700 transition-all hover-lift shadow-lg">
+                    Launch Your AI Sandbox →
+                </button>
+                <button class="px-8 py-4 border-2 border-purple-600 text-purple-600 rounded-full font-semibold hover:bg-purple-600 hover:text-white transition-all">
+                    Book Innovation Demo
+                </button>
+            </div>
+        </div>
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 float-animation">
+            <i data-feather="chevron-down" class="w-8 h-8 text-gray-400"></i>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center mb-16" data-aos="fade-up">
+                Engineered for Life-Saving Innovation
+            </h2>
+            <p class="text-xl text-gray-600 text-center mb-16 max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+                Every feature meticulously crafted to accelerate your path from breakthrough idea to FDA-approved medical AI solution
+            </p>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="p-6 rounded-2xl bg-gradient-to-br from-blue-50 to-purple-50 hover-lift" data-aos="fade-up">
+                    <div class="w-16 h-16 bg-gradient-to-r from-purple-600 to-blue-600 rounded-xl flex items-center justify-center mb-4">
+                        <i data-feather="zap" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Instant AI Infrastructure</h3>
+                    <p class="text-gray-600">Deploy production-ready vector databases (Qdrant, Milvus, Weaviate) in 60 seconds. No DevOps team required.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-gradient-to-br from-green-50 to-blue-50 hover-lift" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-gradient-to-r from-green-600 to-blue-600 rounded-xl flex items-center justify-center mb-4">
+                        <i data-feather="shield" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Fortress-Grade Security</h3>
+                    <p class="text-gray-600">Zero-trust architecture with CISO containers and Cerbos policy engine. Your patient data is safer than in Fort Knox.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-gradient-to-br from-purple-50 to-pink-50 hover-lift" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-gradient-to-r from-purple-600 to-pink-600 rounded-xl flex items-center justify-center mb-4">
+                        <i data-feather="globe" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Global Compliance Ready</h3>
+                    <p class="text-gray-600">GDPR, HIPAA, and FDA-compliant infrastructure across UK, EU, and US regions. Clinical trials made simple.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-gradient-to-br from-yellow-50 to-orange-50 hover-lift" data-aos="fade-up">
+                    <div class="w-16 h-16 bg-gradient-to-r from-orange-600 to-yellow-600 rounded-xl flex items-center justify-center mb-4">
+                        <i data-feather="cpu" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Next-Gen AI Stack</h3>
+                    <p class="text-gray-600">Pre-configured for GPT-4, Claude, Llama-2, and custom models. OCR, embeddings, and RAG pipelines ready out-of-the-box.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-gradient-to-br from-teal-50 to-cyan-50 hover-lift" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-gradient-to-r from-teal-600 to-cyan-600 rounded-xl flex items-center justify-center mb-4">
+                        <i data-feather="lock" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Blockchain Audit Trail</h3>
+                    <p class="text-gray-600">Immutable WORM S3 logging with blockchain verification. Every action permanently recorded for regulatory compliance.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-gradient-to-br from-indigo-50 to-purple-50 hover-lift" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-gradient-to-r from-indigo-600 to-purple-600 rounded-xl flex items-center justify-center mb-4">
+                        <i data-feather="gift" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Funding Accelerator</h3>
+                    <p class="text-gray-600">Built-in grant engine automatically frames your sandbox as R&D expenditure. Unlock £2M+ in innovation funding.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ideal For Section -->
+    <section class="py-20 bg-gradient-to-br from-purple-900 to-blue-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center mb-16" data-aos="fade-up">
+                Trusted By Innovation Leaders
+            </h2>
+            <p class="text-xl text-center mb-16 text-gray-300" data-aos="fade-up" data-aos-delay="200">
+                From garage startups to Fortune 500 pharma companies accelerating their AI transformation
+            </p>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="text-center p-6 glass-effect rounded-2xl" data-aos="fade-up">
+                    <i data-feather="activity" class="w-12 h-12 mx-auto mb-4"></i>
+                    <h3 class="text-lg font-semibold">Clinical AI Startups</h3>
+                    <p class="text-sm text-gray-300 mt-2">From seed to Series B</p>
+                </div>
+                <div class="text-center p-6 glass-effect rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+                    <i data-feather="flask" class="w-12 h-12 mx-auto mb-4"></i>
+                    <h3 class="text-lg font-semibold">Biomedical Labs</h3>
+                    <p class="text-sm text-gray-300 mt-2">Accelerating research breakthroughs</p>
+                </div>
+                <div class="text-center p-6 glass-effect rounded-2xl" data-aos="fade-up" data-aos-delay="200">
+                    <i data-feather="search" class="w-12 h-12 mx-auto mb-4"></i>
+                    <h3 class="text-lg font-semibold">Drug Discovery Teams</h3>
+                    <p class="text-sm text-gray-300 mt-2">AI-powered molecule screening</p>
+                </div>
+                <div class="text-center p-6 glass-effect rounded-2xl" data-aos="fade-up" data-aos-delay="300">
+                    <i data-feather="hospital" class="w-12 h-12 mx-auto mb-4"></i>
+                    <h3 class="text-lg font-semibold">NHS/Trust Innovation Hubs</h3>
+                    <p class="text-sm text-gray-300 mt-2">Digital transformation pioneers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center mb-16" data-aos="fade-up">
+                Investment Tiers That Scale With Your Vision
+            </h2>
+            <p class="text-xl text-gray-600 text-center mb-16 max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+                From pilot projects to enterprise-scale deployments. Every tier includes our core compliance and security features.
+            </p>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover-lift relative" data-aos="fade-up">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-purple-600 text-white px-4 py-1 rounded-full text-sm font-semibold">
+                        Popular
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Med Pilot™</h3>
+                    <p class="text-3xl font-bold mb-4 gradient-text">£4,950</p>
+                    <p class="text-gray-600 mb-6">Monthly | Save 20% with annual plan</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center"><i data-feather="check" class="w-5 h-5 text-green-500 mr-2"></i> Up to 5 Users</li>
+                        <li class="flex items-center"><i data-feather="check" class="w-5 h-5 text-green-500 mr-2"></i> Shared Infrastructure</li>
+                        <li class="flex items-center"><i data-feather="check" class="w-5 h-5 text-green-500 mr-2"></i> Basic Support</li>
+                    </ul>
+                    <button class="w-full py-3 bg-gradient-to-r from-purple-600 to-blue-600 text-white rounded-lg font-semibold hover:from-purple-700 hover:to-blue-700 transition-all">
+                        Start Building →
+                    </button>
+                </div>
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover-lift" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-xl font-bold mb-2">Clinical Sandbox™</h3>
+                    <p class="text-3xl font-bold mb-4 gradient-text">£9,950</p>
+                    <p class="text-gray-600 mb-6">Monthly | Save 25% with annual plan</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center"><i data-feather="check" class="w-5 h-5 text-green-500 mr-2"></i> Up to 20 Users</li>
+                        <li class="flex items-center"><i data-feather="check" class="w-5 h-5 text-green-500 mr-2"></i> Private Infrastructure</li>
+                        <li class="flex items-center"><i data-feather="check" class="w-5 h-5 text-green-500 mr-2"></i> Priority Support</li>
+                    </ul>
+                    <button class="w-full py-3 border-2 border-purple-600 text-purple-600 rounded-lg font-semibold hover:bg-purple-600 hover:text-white transition-all">
+                        Scale Your Vision →
+                    </button>
+                </div>
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover-lift" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-xl font-bold mb-2">Med Enterprise™</h3>
+                    <p class="text-3xl font-bold mb-4 gradient-text">£29,500</p>
+                    <p class="text-gray-600 mb-6">Monthly | Custom enterprise agreements available</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center"><i data-feather="check" class="w-5 h-5 text-green-500 mr-2"></i> Unlimited Users</li>
+                        <li class="flex items-center"><i data-feather="check" class="w-5 h-5 text-green-500 mr-2"></i> Private VPC & IAM</li>
+                        <li class="flex items-center"><i data-feather="check" class="w-5 h-5 text-green-500 mr-2"></i> 24/7 Support</li>
+                    </ul>
+                    <button class="w-full py-3 border-2 border-purple-600 text-purple-600 rounded-lg font-semibold hover:bg-purple-600 hover:text-white transition-all">
+                        Enterprise Consultation →
+                    </button>
+                </div>
+                <div class="bg-gradient-to-br from-purple-600 to-blue-600 text-white rounded-2xl p-8 shadow-lg hover-lift" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="text-xl font-bold mb-2">Med+ Labs</h3>
+                    <p class="text-3xl font-bold mb-4">£49,500+</p>
+                    <p class="mb-6">Monthly | Fully customized solutions</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center"><i data-feather="check" class="w-5 h-5 mr-2"></i> Unlimited Users</li>
+                        <li class="flex items-center"><i data-feather="check" class="w-5 h-5 mr-2"></i> Co-branded Solution</li>
+                        <li class="flex items-center"><i data-feather="check" class="w-5 h-5 mr-2"></i> SCIF-ready</li>
+                    </ul>
+                    <button class="w-full py-3 bg-white text-purple-600 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+                        Build Custom Solution →
+                    </button>
+                </div>
+            </div>
+            <div class="mt-12 text-center" data-aos="fade-up">
+                <p class="text-lg text-gray-600">
+                    <i data-feather="info" class="w-5 h-5 inline mr-2"></i>
+                    NGOs, universities, and research organizations receive 40% automatic discount with .org or .edu verification
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center mb-12" data-aos="fade-up">
+                Ready To Transform Healthcare?
+            </h2>
+            <p class="text-xl text-gray-600 text-center mb-12 max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+                Join 500+ healthcare innovators already building the future of medicine with MedSandbox™
+            </p>
+            <form class="space-y-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <input type="text" placeholder="First Name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-600">
+                    <input type="text" placeholder="Last Name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-600">
+                </div>
+                <input type="email" placeholder="Email Address" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-600">
+                <input type="text" placeholder="Organization" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-600">
+                <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-600">
+                    <option>Select Your Use Case</option>
+                    <option>Clinical AI Startup</option>
+                    <option>Biomedical Lab</option>
+                    <option>Drug Discovery Team</option>
+                    <option>NHS/Trust Innovation Hub</option>
+                    <option>Genomics/Life Sciences Research</option>
+                    <option>Nonprofit Organization</option>
+                </select>
+                <textarea placeholder="Tell us about your project" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-600"></textarea>
+                <button type="submit" class="w-full py-4 bg-gradient-to-r from-purple-600 to-blue-600 text-white rounded-lg font-semibold hover:from-purple-700 hover:to-blue-700 transition-all shadow-lg">
+                    Get Instant Access →
+                </button>
+            </form>
+            <div class="mt-8 text-center" data-aos="fade-up" data-aos-delay="600">
+                <p class="text-gray-500">
+                    <i data-feather="clock" class="w-4 h-4 inline mr-1"></i>
+                    Set up your compliant AI environment in under 5 minutes
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <span class="text-3xl">🧬</span>
+                        <span class="text-2xl font-bold gradient-text">MedSandbox™</span>
+                    </div>
+                    <p class="text-gray-400">Accelerating medical AI innovation through compliant, secure, and scalable infrastructure.</p>
+                    <div class="mt-4 flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-feather="twitter" class="w-5 h-5"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-feather="linkedin" class="w-5 h-5"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-feather="github" class="w-5 h-5"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Product</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white">Features</a></li>
+                        <li><a href="#" class="hover:text-white">Pricing</a></li>
+                        <li><a href="#" class="hover:text-white">Security</a></li>
+                        <li><a href="#" class="hover:text-white">Compliance</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white">About</a></li>
+                        <li><a href="#" class="hover:text-white">Blog</a></li>
+                        <li><a href="#" class="hover:text-white">Careers</a></li>
+                        <li><a href="#" class="hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Legal</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white">Terms of Service</li>
+                        <li><a href="#" class="hover:text-white">HIPAA Compliance</a></li>
+                        <li><a href="#" class="hover:text-white">GDPR</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 MedSandbox™ - Empowering the next generation of medical AI innovators. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+        
+        feather.replace();
+        
+        // Vanta.js background
+        VANTA.GLOBE({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0x667eea,
+            color2: 0x764ba2,
+            backgroundColor: 0xf8fafc,
+            size: 1.0
+        });
+        
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            // Add mobile menu functionality here
+        });
+    </script>
+</body>
+</html>
